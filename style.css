@@ -1,0 +1,293 @@
+@import url('https://fonts.cdnfonts.com/css/pf-tempesta-seven');
+@import url('https://fonts.cdnfonts.com/css/rubber-biscuit');
+@import url('https://fonts.cdnfonts.com/css/scumskullz');
+  @import url('https://fonts.cdnfonts.com/css/so-bad');
+@import url('https://fonts.cdnfonts.com/css/et-artilux');
+                
+                
+
+
+
+
+
+
+.page-wrapper{
+display: grid;
+grid-gap: 20em ;
+justify-content: center;
+padding: 2em;
+max-height: 100%;
+text-align: center;
+  
+}
+
+
+h1{
+font-family: 'So Bad', sans-serif;
+font-size: 90px ;
+max-height: 100%;
+margin-top: .5em;      
+animation: wave 5s infinite ease-in-out; 
+color: #ffffff;
+}
+
+h2::before{
+    content: "ajjcdiaviadibaidbvidajnovjnodovndoijnvidsnovjmdsovondndjcedjndcnujbciscisdsbckaiesncjsjsjjsjsjssjsjsjsjienciesicbiicosocaoncosanosnocmso";
+   font-family: 'Scumskullz', sans-serif;
+   position: absolute;
+   top: 11em;
+   right: -3em;
+   color:white;
+text-shadow: none;
+ 
+}
+
+p{
+
+	line-height: 1.8em;
+	margin-top: 0em;
+}
+
+
+
+h2{
+ color: #ffffff; 
+  text-shadow: 
+    0 0 6px rgba(255, 255, 240, 0.6),
+    0 0 12px rgba(255, 255, 220, 0.5),
+    0 0 24px rgba(255, 255, 200, 0.4),
+    0 0 48px rgba(255, 255, 180, 0.3);
+  animation: flicker 2s infinite;
+   padding: 1em;
+   border-radius:1em;
+	  margin-top: -2.5em;
+	font-size: 19px ;
+  margin-left:5em;
+  width: 25em;
+  height: -6em;
+  
+}	
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+    text-shadow:
+      0 0 6px rgba(255, 255, 255, 0.6),
+      0 0 12px rgba(255, 255, 220, 0.5),
+      0 0 24px rgba(255, 255, 200, 0.4),
+      0 0 48px rgba(255, 255, 180, 0.3);}}
+      
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+
+.summary {
+position: relative;
+	left: -1em;
+font-size: 15px;
+border-radius: 1em;
+color:#efff0e;
+text-align: center ;
+width: 26em;
+height: 15em;
+top: 10em;
+	 display: inline-block;
+  animation: wave 2s infinite ease-in-out;
+  
+
+}
+
+
+
+.preamble{
+padding: 2em; 
+margin-top: 24em; 
+margin-left: -4em;
+width: 60em;
+height: 30em;
+border-radius: 1em;
+animation: wave 2s infinite ease-in-out;
+
+}
+.preamble::before{
+	content: "ajjcdiaviadibaidbvidajnovjnodovndoijnvidsnovjmdsovond";
+   font-family: 'Scumskullz', sans-serif;
+   position: absolute;
+   top: 12em;
+   right:12em;
+                                                
+}
+
+
+
+.explanation{
+
+animation: wave 2s infinite ease-in-out;
+padding:2em;
+width: 40em;
+height: 40em;
+display: grid;
+align-content: center;
+margin-top: -20em;
+margin-left: 8em;
+border-radius: 1em;
+
+} 
+
+.explanation::before{
+	content: "ajjcdiaviadibaidbvidajnovjnodovndoijnvidsnovjmdsovond";
+   font-family: 'Scumskullz', sans-serif;
+   position: absolute;
+   top: 13em;
+   right:2.5em;
+                                                
+}
+
+
+
+
+
+
+.participation{
+
+background-color: #cf51f5 ;
+color: #efff0e;
+padding:2em;
+width: 60em;
+height: 45em;
+margin-left: -9em;
+margin-top: 3em;
+text-align: left;
+border-radius: 1em;
+
+
+}
+
+.benefits{
+position: relative;
+left: 32em;
+top: -40em;
+margin-top: 33em;
+text-align: left;
+background-color: #ff21c0 ;
+color: #efff0e;
+padding:2em;
+width: 40em;
+height: 30em;
+border-radius: 1em;
+
+
+}
+
+h3{
+  font-family: 'So wide', sans-serif;
+	font-size: 50px;
+text-align: center
+;}
+
+    
+
+.requirements{
+margin-top: -42em;
+max-width: 40em;
+height:70em;
+margin-left: 6em;
+background-color: #14b326;
+color: #efff0e;
+padding: 2em;
+border-radius: 1em;
+
+}
+
+
+
+body {
+                                                             
+background-image:url(1x/HELLAUR.png),url(1x/CLOUDM.png), url(1x/1x/baby.png),url(1x/1x/clouds.png),url(cellphone.png),url(1x/hehe.png),url(1x/cloud2.png),url(1x/1x/babaybabay.png),url(1x/moreclouuds.png), url(staraura.jpg);
+background-repeat: no-repeat;
+background-size: 16em,20em,10em,15em,20em,20em,25em,10em,20em,cover;
+background-position-x:73em,36em, 30em,68em,22em,80em,20em,90em,80em,center;
+background-position-y: 29em, 64em, 57em,26.5em,122em,105em,215em,180em,300em,center;
+font-family: 'PF Tempesta Seven', sans-serif; 
+color: rgb(249, 249, 245);        
+font-size: 12px;   
+    cursor: pointer;
+  margin-bottom: 30em;
+  margin-top: 1em;
+}
+
+footer
+{
+
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2em;
+  border-radius: 1em;
+  position: absolute;
+  top: 308em;
+  left: 30%;
+  nav-right: auto;
+  animation: floatAround 60s infinite linear alternate;
+
+}
+
+footer a:link, footer a:visited { color: #ffffff;
+	margin-right: 20px; 
+	}
+
+@keyframes floatAround {
+  0%   { transform: translate(-50%, -50%) translate(0, 0); }
+  25%  { transform: translate(-50%, -50%) translate(200px, -100px); }
+  50%  { transform: translate(-50%, -50%) translate(-150px, 120px); }
+  75%  { transform: translate(-50%, -50%) translate(180px, 150px); }
+  100% { transform: translate(-50%, -50%) translate(0, 0); }
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 200px;
+   background: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  overflow-y: auto;
+  color: #f1f1f1;
+  background-position-y: 29em, 64em, 57em,26.5em,122em,105em,215em,180em,300em,center;
+font-family: 'PF Tempesta Seven', sans-serif; 
+
+}
+
+
+.sidebar h3 {
+  font-size: 17px;
+  margin: 15px 0 10px;
+  color: #b5ff21; 
+}
+
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+
+.sidebar a {
+  display: block;
+  padding: 6px 0;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 10px;
+}
+
+.sidebar a:hover {
+  color: #ffd966;
+}
+ 
+
+a{
+
+  color: #ff21c0;
+}
